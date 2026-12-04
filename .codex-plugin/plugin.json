@@ -1,0 +1,17 @@
+{
+  "name": "codex-claude-relay",
+  "version": "0.1.0",
+  "description": "Return one read-only Claude Code review to the calling Codex task on macOS, with optional transfer to Claude Desktop.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Codex Claude Relay",
+    "shortDescription": "Return one Claude review to the same Codex task.",
+    "longDescription": "Review a project snapshot once with the official Claude Code CLI. Save the original output, session ID and report. On macOS, request transfer to Claude Desktop by default or open the saved session later. Claude can read the supplied test evidence but cannot run tests.",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": [
+      "Review the current project once and return the report.",
+      "Show the saved report for this review."
+    ]
+  }
+}
