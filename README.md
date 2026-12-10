@@ -1,5 +1,7 @@
 # Codex Claude Relay
 
+English · [简体中文](README.zh-CN.md) · [Deutsch](README.de.md)
+
 I use this macOS plugin to send a snapshot of a project and my test evidence to Claude Code for one review. The script prints the result as JSON in the calling Codex task and saves a Markdown report. By default it also asks Claude Desktop to open the review session.
 
 ## Try it offline
